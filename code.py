@@ -1,7 +1,6 @@
 """This program calculates total, average, pass/fail, and grade for students."""
 
 def process_students():
-    """Process student marks and print results."""
     students = [
         {"name": "Rishi", "age": 20, "marks": [78, 85, 92, 67, 88]},
         {"name": "Hari", "age": 21, "marks": [6, 4, 1, 9, 19]}
@@ -39,6 +38,4 @@ def process_students():
 
     print("Program finished")
 
-
-# Call the function
 process_students()
